@@ -18,6 +18,6 @@ webina_io/
 2. **Miss Surpriser** (Live — Digital Gifting E-Commerce & WhatsApp Integration)
 3. **Wonder With Web** (Live — Purpose Coaching, Email Funnel & WooCommerce)
 4. **Webina AI** (In Progress — SaaS Webinar Creator & Exporter)
-5. **Weaknest** (In Progress — Community Platform)
+5. **Weaknest** (Live — Community Platform)
 6. **Client & NDA Systems** (Confidential — Custom Analytics Dashboards, Admin Portals, Lead Dashboards & White-Label AI)
 
